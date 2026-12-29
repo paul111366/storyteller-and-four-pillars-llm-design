@@ -1,0 +1,15 @@
+[project]
+name = "fourpillars"
+version = "0.1.0"
+description = "An LLM storyteller held up by four code-based pillars and corrected by the world"
+requires-python = ">=3.10"
+dependencies = ["anthropic>=2.25", "pydantic>=2"]
+[project.optional-dependencies]
+dev = ["pytest"]
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[tool.setuptools]
+packages = ["fourpillars", "experiments"]
+[tool.pytest.ini_options]
+pythonpath = ["."]
